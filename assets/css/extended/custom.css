@@ -1,4 +1,7 @@
-/* German original next to an English heading, e.g. on the Resources page */
+/* German original as a small grey line under an English heading, e.g. on the Resources page */
 .de {
+    display: block;
     color: var(--secondary);
+    font-size: 0.7em;
+    font-weight: 400;
 }
