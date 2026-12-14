@@ -20,6 +20,12 @@
 
 .profile .profile_inner h1 {
     font-size: 2.5rem;
+    color: var(--darkcolor);
+}
+
+.profile-credit {
+    color: var(--secondary);
+    font-size: 11px;
 }
 
 .profile img {

@@ -32,7 +32,7 @@
         {{- end }}
         {{- /* Override of the theme partial: only this credit line is added */}}
         {{- with .imageCredit }}
-        <small style="color: var(--secondary); font-size: 11px; margin-top: -12px;">{{ . }}</small>
+        <small class="profile-credit">{{ . }}</small>
         {{- end }}
         <h1>{{ .title | default site.Title | markdownify }}</h1>
         <span>{{ .subtitle | markdownify }}</span>
