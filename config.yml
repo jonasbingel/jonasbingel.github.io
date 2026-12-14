@@ -66,7 +66,8 @@ params:
           enabled: true
           title: Jonas Bingel
           subtitle: "I am a Computer Science Student at [TU Darmstadt](https://www.tu-darmstadt.de), Germany."
-          imageUrl: "picture.png"
+          imageUrl: "picture.jpg"
+          imageCredit: "© HMWK / Marcel Geibel"
           imageWidth: 160
           imageHeight: 160
           buttons:
