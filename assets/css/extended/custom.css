@@ -1,0 +1,4 @@
+/* German original next to an English heading, e.g. on the Resources page */
+.de {
+    color: var(--secondary);
+}
