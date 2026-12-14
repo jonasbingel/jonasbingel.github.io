@@ -10,7 +10,7 @@ Hessenbox links are only valid for one year, so this page always lists the curre
 Please message me if a link does not work or if you find any errors.
 > Please note the restrictions and information in the readme file of each Hessenbox folder. Furthermore, note that all of this was created by students.
 
-Feel free to use the material, but please give attribution.
+Feel free to use the material under the [license](#license) below.
 
 ## Exam preparation courses <span class="de">(Klausurvorbereitungskurse Mathe für Info)</span>
 - [Mathe II (Info) KVK Summer 2026](https://next.hessenbox.de/index.php/s/aAfcKqQKrg9Dcop) w/ Deborah Christina Gradl
@@ -28,3 +28,8 @@ Feel free to use the material, but please give attribution.
 
 This is only for exams that are officially published in the LZM (Lernzentrum Mathematik) of the Department of Mathematics (FB04) at TU Darmstadt.  
 The purpose of providing suggested solutions is to create a point of reference. Students should definitely work through the exams themselves beforehand to gain practice.
+
+## License
+Unless otherwise noted, the material on this page is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): you may share and adapt it for non-commercial purposes as long as you give appropriate credit.
+Referenced material from third parties remains under its original license.
+Obviously, the license does not cover the exams themselves, only our suggested solutions.
