@@ -35,4 +35,4 @@ Referenced material from third parties remains under its original license.
 Obviously, the license does not cover the exams themselves, only our suggested solutions.
 
 Credit the authors, the source and the license, for example:
-> Bingel, Berninger & Gradl: *Mathe I (Info) KVK Winter 2024*, [jbingel.me/resources](https://jbingel.me/resources/), licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
+> Bingel & Gradl: *Mathe I (Info) KVK Winter 2025*, [jbingel.me/resources](https://jbingel.me/resources/), licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
