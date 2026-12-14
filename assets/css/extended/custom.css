@@ -1,7 +1,9 @@
-/* German original as a small grey line under an English heading, e.g. on the Resources page */
-.de {
-    display: block;
+/* German original as a small grey line right under an English heading, e.g. on the Resources page.
+   Kept outside the heading so the heading's # anchor link stays next to the heading text. */
+.post-content .de {
+    margin-top: -20px;
     color: var(--secondary);
-    font-size: 0.7em;
-    font-weight: 400;
+    font-family: var(--font-headers);
+    font-size: 16px;
+    font-weight: 500;
 }
